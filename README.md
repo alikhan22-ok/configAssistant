@@ -1,2 +1,4 @@
 # configAssistant
 Automated Multimeter Configuration Assistant
+
+Multimeters are essential tools for electrical engineers, yet they can be difficult to configure quickly. Dial labels are often small and hard to read, and new users may struggle to determine which direction to turn the knob to reach a specific mode, such as voltage, current, or resistance. In situations requiring hands-free operation or rapid configuration, these issues become significant. The goal of this project is to develop a computer vision system that acts as an intelligent assistant. Given an image of the multimeter’s current state and a desired setting, the system calculates the exact number of rotational clicks required to reach the target. This project addresses a real-world problem by automating instrument reading and providing clear feedback using a deep neural network, specifically ResNet18.
